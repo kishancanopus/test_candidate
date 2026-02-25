@@ -1,0 +1,7 @@
+ERROR AnalysisException: Parquet column cannot be converted.
+Caused by: org.apache.spark.sql.execution.datasources.SchemaColumnConvertNotSupportedException:
+Cannot convert column "amount" from STRING to DOUBLE.
+File: s3://datalake/bronze/transactions/load_date=2026-02-25/part-0001.parquet
+
+INFO Previous runs had amount as DOUBLE.
+INFO New extract introduced amount values like "75.00 INR" for some rows.

@@ -1,0 +1,11 @@
+customer_id,name,email,country,created_at
+C001,Alice Smith,alice@example.com,USA,2024-01-01 10:00:00
+C002,Bob Jones,bob@example.com,UK,2024-01-02 11:00:00
+C003,Charlie Brown,charlie@example.com,USA,2024-01-03 12:00:00
+C004,David Wilson,david@example.com,Canada,2024-01-04 13:00:00
+C005,Eve Davis,eve@example.com,UK,2024-01-05 14:00:00
+C006,Frank Miller,frank@example.com,USA,2024-01-06 15:00:00
+C007,Grace Taylor,grace@example.com,Australia,2024-01-07 16:00:00
+C008,Henry Moore,henry@example.com,Canada,2024-01-08 17:00:00
+C009,Ivy White,ivy@example.com,USA,2024-01-09 18:00:00
+C010,Jack Black,jack@example.com,UK,2024-01-10 19:00:00

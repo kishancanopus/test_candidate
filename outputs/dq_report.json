@@ -1,0 +1,30 @@
+{
+    "load_date": "2026-02-25",
+    "checks": [
+        {
+            "name": "Reconciliation",
+            "status": "PASS",
+            "details": "Silver: 6, Rejects: 2, Bronze Distinct: 8"
+        },
+        {
+            "name": "No Duplicates",
+            "status": "PASS",
+            "details": "Dupes in Silver: 0"
+        },
+        {
+            "name": "Null Check",
+            "status": "PASS",
+            "details": "Nulls: 0"
+        },
+        {
+            "name": "Freshness",
+            "status": "PASS",
+            "details": "Max Time: 2026-02-25T07:00:00Z"
+        },
+        {
+            "name": "Schema Drift",
+            "status": "FAIL",
+            "details": "Drift: ['channel', 'merchant_category']"
+        }
+    ]
+}

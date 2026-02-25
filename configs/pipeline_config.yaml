@@ -1,0 +1,14 @@
+load_date: "2026-02-25"
+
+paths:
+  raw: data_sample
+  lake: lake
+
+mandatory_fields:
+  transactions:
+    - transaction_id
+    - account_id
+    - customer_id
+    - transaction_time
+    - amount
+    - currency
